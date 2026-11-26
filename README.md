@@ -8,10 +8,15 @@ and in dense areas the nearest building is often the wrong one. This tool takes 
 and suggests the right building for each, with a confidence score, the top 3 candidates for a
 person to confirm, and a flag when several points land on the same building.
 
+It is built for mapping teams and responders who collect locations over WhatsApp or ChatMap
+and need to know which building each report is about.
+
 It is the building-matching step from [Matata](https://www.matatacrisis.xyz), a crisis damage
 reporting platform, pulled out as a standalone tool. It needs no server and no database.
 
 ## Results
+
+![Murang'a test: WhatsApp pins and the buildings they were matched to](docs/muranga-market-area.png)
 
 Murang'a town, Kenya, 20 Nov 2026. 19 WhatsApp location pins taken outside shops and
 buildings, each with the phone's reported accuracy, then checked against the real building on
