@@ -1,0 +1,328 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "id": "P01",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     37.1605911,
+     -0.7214344
+    ]
+   },
+   "properties": {
+    "id": "P01",
+    "message": "",
+    "accuracy_m": null,
+    "time": "20/11/2026 19:57"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "P02",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     37.1605424,
+     -0.7213791
+    ]
+   },
+   "properties": {
+    "id": "P02",
+    "message": "Accurate to 14 m | BO1 -  Outside Kirimaini Chemist Across the road",
+    "accuracy_m": 14.0,
+    "time": "20/11/2026 19:57"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "P03",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     37.1606026,
+     -0.721412
+    ]
+   },
+   "properties": {
+    "id": "P03",
+    "message": "Accurate to 3 metres | Unity Butchery. Close to Kirimaini chemist",
+    "accuracy_m": 3.0,
+    "time": "20/11/2026 19:57"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "P04",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     37.1605793,
+     -0.7214761
+    ]
+   },
+   "properties": {
+    "id": "P04",
+    "message": "Accurate to 11m. | Kkauto Paints. A neighbour to Unity butchery",
+    "accuracy_m": 11.0,
+    "time": "20/11/2026 19:57"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "P05",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     37.1606125,
+     -0.7216379
+    ]
+   },
+   "properties": {
+    "id": "P05",
+    "message": "Accurate to 15m",
+    "accuracy_m": 15.0,
+    "time": "20/11/2026 19:57"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "P06",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     37.1606444,
+     -0.7217479
+    ]
+   },
+   "properties": {
+    "id": "P06",
+    "message": "Accurate to 15m | Impotex boutique",
+    "accuracy_m": 15.0,
+    "time": "20/11/2026 19:57"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "P07",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     37.1607349,
+     -0.7218355
+    ]
+   },
+   "properties": {
+    "id": "P07",
+    "message": "Accurate to 19m | Maguna Andu - Also same street. I think this is a new building",
+    "accuracy_m": 19.0,
+    "time": "20/11/2026 19:57"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "P08",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     37.161019,
+     -0.7214481
+    ]
+   },
+   "properties": {
+    "id": "P08",
+    "message": "Accurate to 32 metres | Rwathia Bar. Same street",
+    "accuracy_m": 32.0,
+    "time": "20/11/2026 19:57"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "P09",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     37.1610799,
+     -0.722579
+    ]
+   },
+   "properties": {
+    "id": "P09",
+    "message": "Accurate to 14 metres | Edymas Electricals which is neighbouring sivine Dental",
+    "accuracy_m": 14.0,
+    "time": "20/11/2026 19:57"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "P10",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     37.1611468,
+     -0.7227616
+    ]
+   },
+   "properties": {
+    "id": "P10",
+    "message": "Accurate to 13m | Aazan Auto Spares opposite Mkopa",
+    "accuracy_m": 13.0,
+    "time": "20/11/2026 19:57"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "P11",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     37.1611744,
+     -0.7230516
+    ]
+   },
+   "properties": {
+    "id": "P11",
+    "message": "Accurate to 12m. | Wamitwe Electricals and general hardware",
+    "accuracy_m": 12.0,
+    "time": "20/11/2026 19:57"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "P12",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     37.1598325,
+     -0.7230652
+    ]
+   },
+   "properties": {
+    "id": "P12",
+    "message": "Accurate to 16m | Gathatwa plaza. Stands on its own",
+    "accuracy_m": 16.0,
+    "time": "20/11/2026 19:57"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "P13",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     37.1581618,
+     -0.7215116
+    ]
+   },
+   "properties": {
+    "id": "P13",
+    "message": "Ngeka Centre. Stands on its own. Accurate to 14m",
+    "accuracy_m": 14.0,
+    "time": "20/11/2026 19:57"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "P14",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     37.1573199,
+     -0.7218315
+    ]
+   },
+   "properties": {
+    "id": "P14",
+    "message": "Accurate to 26m. Right at the gate. Pcea murang'a town church",
+    "accuracy_m": 26.0,
+    "time": "20/11/2026 19:57"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "P15",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     37.1528336,
+     -0.7259885
+    ]
+   },
+   "properties": {
+    "id": "P15",
+    "message": "Accurate to 12m | Opposite shell",
+    "accuracy_m": 12.0,
+    "time": "20/11/2026 19:57"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "P16",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     37.152844,
+     -0.7259445
+    ]
+   },
+   "properties": {
+    "id": "P16",
+    "message": "Accurate to 15m | Opposite shell | It's actually same building as previous one",
+    "accuracy_m": 15.0,
+    "time": "20/11/2026 19:57"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "P17",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     37.1526183,
+     -0.7266455
+    ]
+   },
+   "properties": {
+    "id": "P17",
+    "message": "Muthokinjo. I don't think it exists. Opposite shell but like 10m away from it",
+    "accuracy_m": null,
+    "time": "20/11/2026 19:57"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "P18",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     37.152337,
+     -0.7280169
+    ]
+   },
+   "properties": {
+    "id": "P18",
+    "message": "Accurate to 10m. New Magunas. Not sure if it mapped. It is clos3 to the older magunas supermarket",
+    "accuracy_m": 10.0,
+    "time": "20/11/2026 19:57"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "P19",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     37.1521082,
+     -0.7283886
+    ]
+   },
+   "properties": {
+    "id": "P19",
+    "message": "Accurate to 13m. Stll new magunas",
+    "accuracy_m": 13.0,
+    "time": "20/11/2026 19:57"
+   }
+  }
+ ]
+}
